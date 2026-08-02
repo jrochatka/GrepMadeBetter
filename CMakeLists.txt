@@ -7,6 +7,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 add_library(gmb_lib
     src/ArgumentParser.cpp
+    src/SearchEngine.cpp
 )
 
 target_include_directories(gmb_lib

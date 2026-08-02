@@ -4,6 +4,9 @@
 #include <cstdio>
 #include <fstream>
 #include "ArgumentParser.hpp"
+#include "Config.hpp"
+#include "SearchEngine.hpp"
+
 
 using namespace std;
 
